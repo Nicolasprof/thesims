@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rua dos PDFs - Painel Lateral</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+    <div id="ui-container">
+        <h1>Rua dos PDFs</h1>
+
+        <label class="btn">
+            + PESSOAS
+            <input type="file" id="pdfInput" multiple>
+        </label>
+
+        <button class="btn btn-blue" onclick="downloadJSON()">Salvar</button>
+        <label class="btn btn-blue">
+            Carregar
+            <input type="file" id="jsonInput" accept=".json">
+        </label>
+        <button class="btn btn-red" onclick="resetGame()">Reset</button>
+    </div>
+
+    <!-- PAINEL DE MULTIDÃO NO CANTO DIREITO -->
+    <div id="crowd-panel">
+        <div id="crowd-count">POP: 0</div>
+        <div id="crowd-visual"></div> 
+    </div>
+
+    <div id="stats-bar">Carregando...</div>
+
+    <div id="notifications"></div>
+    <canvas id="gameCanvas"></canvas>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
